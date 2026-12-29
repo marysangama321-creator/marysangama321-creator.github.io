@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.marysangama321_creator.twa",
+    "sha256_cert_fingerprints": ["69:00:C6:FB:5A:2E:D8:E3:40:A0:BF:84:71:39:A6:B7:5E:DF:34:2E:2E:C0:4E:22:1A:37:23:C4:F1:86:2B:8D"]
+  }
+}]
